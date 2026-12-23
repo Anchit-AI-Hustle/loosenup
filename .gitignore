@@ -39,7 +39,11 @@ site/
 .voice/
 .agents/
 skills-lock.json
-.claude/skills/
+.claude/skills/*
+!.claude/skills/website-creation/
+!.claude/skills/taste-search/
+!.claude/skills/taste-director/
+!.claude/skills/brand-adherence/
 .claude/launch.json
 
 # The iPhone app file is re-signed every few days (scripts/renew-iphone.sh); scripts/deploy.sh uploads it.
